@@ -58,7 +58,7 @@ make
 
 ## Trabajo en equipo y mi rol
 
-Este proyecto fue desarrollado de forma colaborativa en equipo junto a compañeros de cursada de la UTN FRBA.
+Proyecto desarrollado de forma colaborativa en equipo para la cursada de la UTN FRBA, trabajando de manera iterativa a lo largo de las cuatro entregas mediante Git (ramas, *Pull Requests* y resolución de conflictos).
 
-- **Mi aporte principal:** *[Completar con 2 o 3 puntos concretos de lo que hiciste vos: por ejemplo, diseño de reglas en Flex/Bison, implementación de estructuras de la Tabla de Símbolos, validaciones semánticas, armado del reporte final o pruebas y debugging]*.
-- **Colaboradores:** *[Opcional: mencionar los nombres o usuarios de GitHub de tu grupo]*.
+- **Participación transversal:** Colaboré activamente en todas las etapas del analizador —desde la lógica del autómata en C y las reglas léxicas/sintácticas en Flex y Bison, hasta la Tabla de Símbolos y las validaciones semánticas.
+- **Integración y pruebas:** Participé en el armado de los reportes de salida, revisión de código, *debugging* de memoria y validación contra los casos de prueba de cada entrega.
